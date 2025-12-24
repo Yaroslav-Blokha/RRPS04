@@ -1,0 +1,25 @@
+{
+  "name": "rrps04",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "singleton": "node patterns/singleton/example.js",
+    "factory-method": "node patterns/factory-method/example.js",
+    "abstract-factory": "node patterns/abstract-factory/example.js",
+    "builder": "node patterns/builder/example.js",
+    "prototype": "node patterns/prototype/example.js",
+    "test": "npm run singleton && npm run factory-method && npm run abstract-factory && npm run builder && npm run prototype"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "",
+  "repository": {},
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "dotenv": "^17.2.3"
+  }
+}
